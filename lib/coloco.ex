@@ -1,8 +1,7 @@
 defmodule Coloco do
-  # import DryDoc
+  import DryDoc
 
-  # @moduledoc doc_from_readme()
-  @moduledoc Coloco |> DryDoc.from_readme()
+  @moduledoc doc_from_readme()
 
   defmacro global_css({:sigil_H, _, [{_, meta, [css]}, _]}) do
     css = remove_surrounding_tags(css, "style", "CSS", "global_css")
@@ -21,8 +20,6 @@ defmodule Coloco do
       ""
     end
   end
-
-  @doc Coloco |> DryDoc.from_file("README.md", :scope_css)
 
   defmacro scope_css({:sigil_H, _, [{_, meta, [css]}, _]}) do
     css = remove_surrounding_tags(css, "style", "CSS", "scope_css")
