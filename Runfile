@@ -18,3 +18,9 @@ read: docs # open the docs site after building
 
 test: build # run all coloco tests
 	mix test $(@)
+
+format: # run automatic code formatter
+	mix format
+
+check: # run dialyzer (https://www.erlang.org/docs/20/man/dialyzer.html)
+	mix dialyzer

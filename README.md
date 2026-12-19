@@ -2,12 +2,16 @@
 
 <!-- @moduledoc Coloco -->
 
-🚧 Currently experimental, under active development. APIs subject to change, feedback
-welcome. 🚧
+<!-- [![tests](https://github.com/e2enterprises/coloco/workflows/tests/badge.svg)](https://gi  thub.com/e2enterprises/coloco/actions) -->
+[![format](https://github.com/e2enterprises/coloco/workflows/format/badge.svg)](https://github.com/e2enterprises/coloco/actions)
+[![dialyzer](https://github.com/e2enterprises/coloco/workflows/dialyzer/badge.svg)](https://github.com/e2enterprises/coloco/actions)
+[![latest release](https://img.shields.io/github/release/e2enterprises/coloco.svg)](https://github.com/e2enterprises/coloco/releases/latest)
+[![license](https://img.shields.io/github/license/e2enterprises/coloco.svg?color=blue)](https://github.com/e2enterprises/coloco/blob/master/LICENSE)
+[![create! don't generate](https://raw.githubusercontent.com/e2enterprises/zmex/refs/heads/main/priv/static/images/create-dont-generate.svg)](https://createdontgenerate.com)
+
+_**Together at last.** HTML+CSS+JS unified in one cozy DSL (with help from friends: [LiveView](https://github.com/phoenixframework/phoenix_live_view), [Temple](https://github.com/mhanberg/temple), [PostCSS](https://postcss.org/))_
 
 ```elixir
-# Finally, unifying HTML + CSS + JS in one cozy DSL
-#                  via Temple, LiveView, and Coloco
 temple do
   div class:
         scope_css(~H"""
@@ -28,6 +32,9 @@ temple do
   end
 end
 ```
+
+> [!NOTE]
+> 🚧 Under active development, feedback & collaboration welcome 🚧
 
 ## Why?
 
