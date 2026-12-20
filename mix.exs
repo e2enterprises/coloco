@@ -48,11 +48,11 @@ defmodule Coloco.MixProject do
 
   defp deps do
     [
-      {:phoenix, "~> 1.8.9"},
-      {:phoenix_html, "~> 4.1"},
-      {:phoenix_live_reload, "~> 1.2", only: :dev},
-      {:phoenix_live_view, "~> 1.2.0"},
-      {:ex_doc, "~> 0.34", only: :dev, runtime: false},
+      {:phoenix, "~> 1.8.19"},
+      {:phoenix_html, "~> 4.4.0"},
+      {:phoenix_live_reload, "~> 1.7.0", only: :dev},
+      {:phoenix_live_view, "~> 1.2.18"},
+      {:ex_doc, "~> 0.40.5", only: :dev, runtime: false},
       {:dry_doc, "~> 0.1.3"},
       {:makeup_js, "~> 0.1.0", only: :dev, runtime: false},
       {:makeup_diff, "~> 0.1.0", only: :dev, runtime: false},
