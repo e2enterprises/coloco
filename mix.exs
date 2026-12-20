@@ -53,8 +53,7 @@ defmodule Coloco.MixProject do
       {:phoenix_live_reload, "~> 1.2", only: :dev},
       {:phoenix_live_view, "~> 1.2.0"},
       {:ex_doc, "~> 0.34", only: :dev, runtime: false},
-      # {:dry_doc, "~> 0.1.3"},
-      {:dry_doc, git: "https://github.com/e2enterprises/dry_doc.git"},
+      {:dry_doc, "~> 0.1.3"},
       {:makeup_js, "~> 0.1.0", only: :dev, runtime: false},
       {:makeup_diff, "~> 0.1.0", only: :dev, runtime: false},
       {:dialyxir, "~> 1.4.9", only: [:dev, :test], runtime: false}
